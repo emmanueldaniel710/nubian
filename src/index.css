@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-terracotta: #C85A3F;
+  --color-terracotta-hover: #B0472F;
+  --color-olive-leaf: #4B5E39;
+  --color-olive-hover: #3A4A2B;
+  --color-gold-accent: #D4A24E;
+  --color-warm-cream: #FDF9F2;
+  --color-charcoal: #2E2E2E;
+  --color-espresso: #1F1410;
+  --color-sage: #88A17B;
+  --color-beige-border: #E8E1D5;
+
+  --font-serif: "Lora", Georgia, serif;
+  --font-sans: "Montserrat", system-ui, -apple-system, sans-serif;
+  --font-body: "Source Sans 3", "Lato", system-ui, sans-serif;
+}
+
+/* Base styles configuration */
+@layer base {
+  body {
+    font-family: var(--font-body);
+    background-color: var(--color-warm-cream);
+    color: var(--color-charcoal);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-serif);
+    color: var(--color-espresso);
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Custom scroll bar to match brand colors */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #F8F3E9;
+}
+::-webkit-scrollbar-thumb {
+  background: #D5CBB9;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C85A3F;
+}

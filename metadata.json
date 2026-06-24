@@ -1,0 +1,6 @@
+{
+  "name": "The Nubian Cook",
+  "description": "Professional, appetite-forward meal delivery & takeaway website for The Nubian Cook in Port Harcourt, Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
